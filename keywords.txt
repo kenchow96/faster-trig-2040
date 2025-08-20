@@ -1,0 +1,24 @@
+#######################################
+# Syntax Coloring Map For faster-trig-2040
+#######################################
+
+#######################################
+# Datatypes (KEYWORD1)
+#######################################
+q16_16_t	KEYWORD1
+q1_31_t		KEYWORD1
+
+#######################################
+# Methods and Functions (KEYWORD2)
+#######################################
+fast_sin	KEYWORD2
+fast_cos	KEYWORD2
+fast_sin_q16	KEYWORD2
+fast_cos_q16	KEYWORD2
+
+#######################################
+# Constants (LITERAL1)
+#######################################
+PI_Q16_16		LITERAL1
+TWO_PI_Q16_16	LITERAL1
+HALF_PI_Q16_16	LITERAL1
